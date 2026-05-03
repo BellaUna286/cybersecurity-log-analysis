@@ -25,6 +25,7 @@ This type of analysis is used in Security Operations Centers (SOC) to detect pot
 - Add time-based attack detection  
 - Visualize suspicious activity with charts  
 - Process larger, real-world datasets  
-- Integrate with automated alert systems  
+- Integrate with automated alert systems
+- 
 
 ---
